@@ -22,4 +22,4 @@ Option `-p` is set for passive reconnaissance and `-d` is for the target domain.
 _Note: By default the outputs are saved to the `output` folder._
 
 # Configuring wordlist.txt
-Edit the wordlist.txt file in the `/source/scanners/configs/wordlist.txt`. Add one directory per line based on your requirements.
+Edit the wordlist.txt file in the `/source/scanners/configs/wordlist.txt` for directory fuzzing. Add one directory per line based on your requirements.
